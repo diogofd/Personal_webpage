@@ -60,6 +60,7 @@ h3{font:500 1rem/1.5 Plex,Arial,sans-serif;letter-spacing:-.15px;margin:0 0 9px}
 footer{border-top:1px solid var(--rule);padding:22px 0 27px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:.8rem}
 .closing-mark{font:400 2rem/1.2 ClosingSymbols,ClosingRare,ClosingMath,ClosingText,'Segoe UI Symbol',serif;font-variant-emoji:text;text-align:center;color:var(--muted);padding:12px 0 32px;user-select:none}
 .essay{padding:36px 0 44px}
+.writing-page::selection{background-color:color-mix(in srgb,var(--accent) 25%,var(--bg));color:var(--ink)}
 .back{font-size:.875rem;color:var(--muted)}
 .essay-heading{padding:39px 0 30px;border-bottom:1px solid var(--rule);margin-bottom:32px}
 .essay-heading h1{font:400 2.375rem/1.2 Spectral,Georgia,serif;letter-spacing:-.025em;margin:12px 0 20px;max-width:670px}
