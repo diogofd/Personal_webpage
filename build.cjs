@@ -48,7 +48,7 @@ const essays = fs.readdirSync(path.join(__dirname, 'content/writing')).filter(f 
   if (body.includes('katex-error')) throw new Error('Math failed in ' + file);
   const date = new Intl.DateTimeFormat('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(meta.date));
   write('writing/' + slug + '/index.html', page(meta.title + ' · ' + site.name, meta.summary,
-    '<main class="essay"><a class="back" href="../../">Back to home</a><div class="essay-heading"><p class="metadata">' + escape(date) + ' · Mathematics</p><h1>' + escape(meta.title) + '</h1><p class="byline">' + escape(site.name) + '</p></div><article class="prose">' + body + '</article><script defer src="../../assets/margin-notes.js"></script>' +
+    '<main class="essay writing-page"><a class="back" href="../../">Back to home</a><div class="essay-heading"><p class="metadata">' + escape(date) + ' · Mathematics</p><h1>' + escape(meta.title) + '</h1><p class="byline">' + escape(site.name) + '</p></div><article class="prose">' + body + '</article><script defer src="../../assets/margin-notes.js"></script>' +
     (meta.note ? '<p class="original-note">' + escape(meta.note) + '</p>' : '') + '</main>', '../../', 'writing/' + slug + '/'));
   return { ...meta, slug };
 }).filter(Boolean).sort((a,b) => b.date.localeCompare(a.date));
